@@ -1,3 +1,27 @@
+Lets you use AI agents to view cars' MOT History easily.
+
+fast setup:
+
+
+```
+git clone https://github.com/h-kakar11/mot-check-cli-for-agents.git
+cd mot-check-cli-for-agents
+cat << 'EOF' > .env
+MOT_CLIENT_ID=your-client-id
+MOT_CLIENT_SECRET=your-client-secret
+MOT_API_KEY=your-api-key
+MOT_TOKEN_URL=https://login.microsoftonline.com/<tenant-id>/oauth2/v2.0/token
+```
+then go into the .env file and change client id and client secret and you're done. 
+
+to run yourself: 
+
+```
+cd <path/to/where/you/cloned>
+py cli.py
+```
+## verbose:
+
 #!/usr/bin/env python3
 
 cli.py - show the MOT history and details of a UK vehicle.
